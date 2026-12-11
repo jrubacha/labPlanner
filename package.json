@@ -1,0 +1,30 @@
+{
+  "name": "lab-planner",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Innovation Lab Planner: plan and budget a university makerspace. Static app; data lives in a private GitHub repo.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "seed": "node scripts/make-seed.mjs",
+    "e2e": "node e2e/acceptance.mjs"
+  },
+  "dependencies": {
+    "@preact/signals": "^2.12.0",
+    "immer": "^11.2.14",
+    "preact": "^11.3.0",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "jsdom": "^31.2.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

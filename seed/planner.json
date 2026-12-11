@@ -1,0 +1,806 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "a9f61a19-31ee-473a-83bc-863a3fe19be6",
+      "name": "Metal lathe 14×40",
+      "quantity": 1,
+      "unitCost": 0,
+      "extraCosts": [
+        {
+          "id": "570eea21-5e86-4b16-8891-e1bef90692cf",
+          "label": "Freight",
+          "amount": 45000
+        },
+        {
+          "id": "741d3cb2-b7b8-46ed-ad73-e5caaa437a9e",
+          "label": "Liftgate",
+          "amount": 9500
+        }
+      ],
+      "costType": "one-time",
+      "included": true,
+      "parentIds": [],
+      "roomId": "e94f3f97-38ee-42bd-803a-d7072da2b293",
+      "tagIds": [
+        "034d9a9c-bb0b-4683-8894-8268c7956fba",
+        "3c3bb755-8dc8-4b7f-997a-0b0c1420a909"
+      ],
+      "requirements": [
+        {
+          "id": "9ae06e8a-6487-4d2a-a8e8-d7aef41acda9",
+          "requirementId": "b66113a0-3a89-45ae-b4f7-f8542dff5b1f",
+          "qty": 1,
+          "note": "30A single-phase"
+        }
+      ],
+      "phaseId": "25d232a2-270f-4e20-9032-31e936d0262f",
+      "targetDate": "2027-02-15",
+      "statusId": "9b79ede8-4e7a-44cb-96b6-f2918e5334ee",
+      "priority": "High",
+      "specs": [
+        {
+          "id": "acaf6508-dcf3-4328-8f82-d500048b4cb7",
+          "key": "Swing over bed",
+          "value": "14 in"
+        },
+        {
+          "id": "ea5cfa45-73e8-49dd-ae43-24662910ed79",
+          "key": "Distance between centers",
+          "value": "40 in"
+        },
+        {
+          "id": "afd80409-f2af-40c2-8153-e3390d38921a",
+          "key": "Power",
+          "value": "220V 1-phase, 2 HP"
+        },
+        {
+          "id": "a4e15d9b-7a66-4df6-a3da-350fd52aa84a",
+          "key": "Weight",
+          "value": "1,980 lb"
+        }
+      ],
+      "notes": "Needs a **level slab**; check floor loading before delivery.",
+      "links": []
+    },
+    {
+      "id": "bed6c0a0-81c5-4945-8ce8-9f3416fcec0e",
+      "name": "4-jaw chuck 8\"",
+      "quantity": 1,
+      "unitCost": 0,
+      "extraCosts": [],
+      "costType": "one-time",
+      "included": true,
+      "parentIds": [
+        "a9f61a19-31ee-473a-83bc-863a3fe19be6"
+      ],
+      "roomId": "e94f3f97-38ee-42bd-803a-d7072da2b293",
+      "tagIds": [
+        "b26f70f3-d34c-4144-84c6-4cf094891131",
+        "3c3bb755-8dc8-4b7f-997a-0b0c1420a909"
+      ],
+      "requirements": [],
+      "phaseId": "25d232a2-270f-4e20-9032-31e936d0262f",
+      "targetDate": "2027-02-15",
+      "statusId": "1db4895b-08ea-493d-9329-7ccb522774c2",
+      "priority": null,
+      "specs": [],
+      "notes": "",
+      "links": []
+    },
+    {
+      "id": "8663214f-f405-4eab-9ef9-bf72affa5ff0",
+      "name": "Lathe tooling kit",
+      "quantity": 1,
+      "unitCost": 68000,
+      "extraCosts": [],
+      "costType": "one-time",
+      "included": true,
+      "parentIds": [
+        "a9f61a19-31ee-473a-83bc-863a3fe19be6"
+      ],
+      "roomId": "e94f3f97-38ee-42bd-803a-d7072da2b293",
+      "tagIds": [
+        "b26f70f3-d34c-4144-84c6-4cf094891131",
+        "3c3bb755-8dc8-4b7f-997a-0b0c1420a909"
+      ],
+      "requirements": [],
+      "phaseId": "25d232a2-270f-4e20-9032-31e936d0262f",
+      "targetDate": "2027-03-01",
+      "statusId": "1db4895b-08ea-493d-9329-7ccb522774c2",
+      "priority": null,
+      "specs": [],
+      "notes": "Carbide insert holders, boring bars, cutoff blade.",
+      "links": []
+    },
+    {
+      "id": "2c3d82e9-6591-4b56-81db-cc22a9ca2081",
+      "name": "CNC router 4×8",
+      "quantity": 1,
+      "unitCost": 0,
+      "extraCosts": [
+        {
+          "id": "251387d0-eedc-4422-a970-bff51079f67c",
+          "label": "Freight",
+          "amount": 120000
+        },
+        {
+          "id": "d5065f20-2848-4fa8-9d75-a5d95433e2ff",
+          "label": "Installation & training",
+          "amount": 250000
+        }
+      ],
+      "costType": "one-time",
+      "included": true,
+      "parentIds": [],
+      "roomId": "e94f3f97-38ee-42bd-803a-d7072da2b293",
+      "tagIds": [
+        "d3ce06ef-32a6-4726-84e5-ba948b8a3c9a",
+        "43d6c225-5473-44aa-b659-280293f38770",
+        "55d4b3c1-35bc-4f5f-8355-5447757742b1"
+      ],
+      "requirements": [
+        {
+          "id": "086e67aa-4e27-41ee-a71e-3b45fb11e175",
+          "requirementId": "b66113a0-3a89-45ae-b4f7-f8542dff5b1f",
+          "qty": 1,
+          "note": "50A"
+        },
+        {
+          "id": "9f8033e6-6a89-4cff-b054-783fb309b121",
+          "requirementId": "3115eb15-1f9f-492a-a0c2-1c5c67d59def",
+          "qty": 1,
+          "note": ""
+        },
+        {
+          "id": "f17abc2d-638b-45e5-8aa3-6af1bffcad80",
+          "requirementId": "4cae958c-96b0-40c5-94ca-3728fa3c1303",
+          "qty": 1,
+          "note": ""
+        }
+      ],
+      "phaseId": "25d232a2-270f-4e20-9032-31e936d0262f",
+      "targetDate": "2027-03-15",
+      "statusId": "1db4895b-08ea-493d-9329-7ccb522774c2",
+      "priority": "High",
+      "specs": [],
+      "notes": "",
+      "links": []
+    },
+    {
+      "id": "d75aab6b-d122-4240-9684-5d9510085ff3",
+      "name": "Cabinet table saw (flesh-sensing)",
+      "quantity": 1,
+      "unitCost": 0,
+      "extraCosts": [],
+      "costType": "one-time",
+      "included": true,
+      "parentIds": [],
+      "roomId": "e94f3f97-38ee-42bd-803a-d7072da2b293",
+      "tagIds": [
+        "d3ce06ef-32a6-4726-84e5-ba948b8a3c9a",
+        "55d4b3c1-35bc-4f5f-8355-5447757742b1"
+      ],
+      "requirements": [
+        {
+          "id": "7a118b26-2972-4a44-a3c3-b0617484b38d",
+          "requirementId": "b66113a0-3a89-45ae-b4f7-f8542dff5b1f",
+          "qty": 1,
+          "note": "30A"
+        },
+        {
+          "id": "ffae8f84-d5ac-46f8-9f67-903db2b7c1ae",
+          "requirementId": "3115eb15-1f9f-492a-a0c2-1c5c67d59def",
+          "qty": 1,
+          "note": ""
+        }
+      ],
+      "phaseId": "25d232a2-270f-4e20-9032-31e936d0262f",
+      "targetDate": "2027-02-01",
+      "statusId": "1db4895b-08ea-493d-9329-7ccb522774c2",
+      "priority": "High",
+      "specs": [],
+      "notes": "",
+      "links": []
+    },
+    {
+      "id": "2e5349e1-b8a9-4fb6-bcc8-4cc83c37669d",
+      "name": "Cyclone dust collector 5 HP",
+      "quantity": 1,
+      "unitCost": 0,
+      "extraCosts": [
+        {
+          "id": "d4b846c8-6c50-46bb-b9fa-bfaa227bdcc2",
+          "label": "Ducting install",
+          "amount": 180000
+        }
+      ],
+      "costType": "one-time",
+      "included": true,
+      "parentIds": [
+        "2c3d82e9-6591-4b56-81db-cc22a9ca2081",
+        "d75aab6b-d122-4240-9684-5d9510085ff3"
+      ],
+      "roomId": "e94f3f97-38ee-42bd-803a-d7072da2b293",
+      "tagIds": [
+        "1eb496e6-b8b4-4c94-bbd8-16487b04973a",
+        "55d4b3c1-35bc-4f5f-8355-5447757742b1"
+      ],
+      "requirements": [
+        {
+          "id": "0bf7c141-ff26-4332-b4d9-db9a97470024",
+          "requirementId": "b66113a0-3a89-45ae-b4f7-f8542dff5b1f",
+          "qty": 1,
+          "note": "30A"
+        }
+      ],
+      "phaseId": "25d232a2-270f-4e20-9032-31e936d0262f",
+      "targetDate": "2027-02-01",
+      "statusId": "1db4895b-08ea-493d-9329-7ccb522774c2",
+      "priority": null,
+      "specs": [],
+      "notes": "",
+      "links": []
+    },
+    {
+      "id": "d940221d-23fc-45b6-a00c-598b5605d361",
+      "name": "Router bits & saw blades",
+      "quantity": 1,
+      "unitCost": 120000,
+      "extraCosts": [],
+      "costType": "recurring",
+      "included": true,
+      "parentIds": [
+        "2c3d82e9-6591-4b56-81db-cc22a9ca2081",
+        "d75aab6b-d122-4240-9684-5d9510085ff3"
+      ],
+      "roomId": "e94f3f97-38ee-42bd-803a-d7072da2b293",
+      "tagIds": [
+        "63bf29c7-88c0-47cb-adae-cd9213be43cb",
+        "55d4b3c1-35bc-4f5f-8355-5447757742b1"
+      ],
+      "requirements": [],
+      "phaseId": "25d232a2-270f-4e20-9032-31e936d0262f",
+      "targetDate": null,
+      "statusId": "1db4895b-08ea-493d-9329-7ccb522774c2",
+      "priority": null,
+      "specs": [],
+      "notes": "Annual replacement budget.",
+      "links": []
+    },
+    {
+      "id": "4c14842d-7478-4c39-b3f8-ce0c55a8a2ae",
+      "name": "CO₂ laser cutter 60W",
+      "quantity": 1,
+      "unitCost": 0,
+      "extraCosts": [],
+      "costType": "one-time",
+      "included": true,
+      "parentIds": [],
+      "roomId": "b05f46ec-2c48-497c-8440-95a30afe32a4",
+      "tagIds": [
+        "43d6c225-5473-44aa-b659-280293f38770"
+      ],
+      "requirements": [
+        {
+          "id": "709af31a-b446-447c-a1ae-36eb6bb609d1",
+          "requirementId": "01e040a4-c578-46f3-8bd7-26a91f6f3025",
+          "qty": 1,
+          "note": ""
+        },
+        {
+          "id": "bfbb570b-e174-4f9b-b774-747af91ae025",
+          "requirementId": "fabc264d-40a0-4480-bed4-1b47b59a2331",
+          "qty": 1,
+          "note": "Exterior exhaust"
+        },
+        {
+          "id": "6ea7f7a0-bff3-41cf-a95e-d92c36060b17",
+          "requirementId": "4cae958c-96b0-40c5-94ca-3728fa3c1303",
+          "qty": 1,
+          "note": ""
+        }
+      ],
+      "phaseId": "6a79ef85-e0c1-4fb1-a353-ba6515563ca5",
+      "targetDate": "2027-07-15",
+      "statusId": "1db4895b-08ea-493d-9329-7ccb522774c2",
+      "priority": "Medium",
+      "specs": [],
+      "notes": "",
+      "links": []
+    },
+    {
+      "id": "02579dc2-3999-4978-8c0c-ff15438c77b2",
+      "name": "Laser fume extractor",
+      "quantity": 1,
+      "unitCost": 0,
+      "extraCosts": [],
+      "costType": "one-time",
+      "included": true,
+      "parentIds": [
+        "4c14842d-7478-4c39-b3f8-ce0c55a8a2ae"
+      ],
+      "roomId": "b05f46ec-2c48-497c-8440-95a30afe32a4",
+      "tagIds": [
+        "1eb496e6-b8b4-4c94-bbd8-16487b04973a"
+      ],
+      "requirements": [
+        {
+          "id": "51c8db5c-9790-4e6f-90b2-ff361f4e9f12",
+          "requirementId": "01e040a4-c578-46f3-8bd7-26a91f6f3025",
+          "qty": 1,
+          "note": ""
+        }
+      ],
+      "phaseId": "6a79ef85-e0c1-4fb1-a353-ba6515563ca5",
+      "targetDate": "2027-07-15",
+      "statusId": "1db4895b-08ea-493d-9329-7ccb522774c2",
+      "priority": null,
+      "specs": [],
+      "notes": "",
+      "links": []
+    },
+    {
+      "id": "ff39dbdc-5278-44bf-9978-4b10c4ed5fe4",
+      "name": "FDM 3D printer",
+      "quantity": 4,
+      "unitCost": 0,
+      "extraCosts": [],
+      "costType": "one-time",
+      "included": true,
+      "parentIds": [],
+      "roomId": "b05f46ec-2c48-497c-8440-95a30afe32a4",
+      "tagIds": [
+        "43d6c225-5473-44aa-b659-280293f38770"
+      ],
+      "requirements": [
+        {
+          "id": "8d809735-6126-4d19-8f93-6c64028c976a",
+          "requirementId": "4cae958c-96b0-40c5-94ca-3728fa3c1303",
+          "qty": 1,
+          "note": ""
+        }
+      ],
+      "phaseId": "6a79ef85-e0c1-4fb1-a353-ba6515563ca5",
+      "targetDate": "2027-08-01",
+      "statusId": "1db4895b-08ea-493d-9329-7ccb522774c2",
+      "priority": "Medium",
+      "specs": [],
+      "notes": "",
+      "links": []
+    },
+    {
+      "id": "786f491f-e4c2-459a-8e87-07804ae42a9b",
+      "name": "Workbench (maple top)",
+      "quantity": 6,
+      "unitCost": 89000,
+      "extraCosts": [],
+      "costType": "one-time",
+      "included": true,
+      "parentIds": [],
+      "roomId": "e94f3f97-38ee-42bd-803a-d7072da2b293",
+      "tagIds": [
+        "55d4b3c1-35bc-4f5f-8355-5447757742b1"
+      ],
+      "requirements": [],
+      "phaseId": "25d232a2-270f-4e20-9032-31e936d0262f",
+      "targetDate": null,
+      "statusId": "cb19e310-ac0f-4769-bd31-59a6c747260e",
+      "priority": "Low",
+      "specs": [],
+      "notes": "",
+      "links": []
+    }
+  ],
+  "vendors": [
+    {
+      "id": "8c7716d5-9d48-44c0-86bc-ef82ac020dbe",
+      "name": "Precision Tools Inc.",
+      "website": "https://example.com/precision-tools",
+      "contactName": "Dana Ortiz",
+      "email": "sales@example.com",
+      "phone": "555-0101",
+      "accountNumber": "UNI-44821",
+      "shippingNotes": "Free shipping over $1,000. Freight quoted per order.",
+      "notes": ""
+    },
+    {
+      "id": "f45c2173-3baf-4d7a-9c4c-3d46dc613d1b",
+      "name": "Machine Depot",
+      "website": "https://example.com/machine-depot",
+      "contactName": "Sam Lee",
+      "email": "quotes@example.com",
+      "phone": "555-0144",
+      "accountNumber": "",
+      "shippingNotes": "LTL freight; liftgate +$95.",
+      "notes": ""
+    },
+    {
+      "id": "6d21b53c-b1ae-4996-8a2a-91af15b50af5",
+      "name": "Maker Supply Co.",
+      "website": "https://example.com/maker-supply",
+      "contactName": "",
+      "email": "edu@example.com",
+      "phone": "",
+      "accountNumber": "",
+      "shippingNotes": "Education discount 10% applied at quote.",
+      "notes": ""
+    },
+    {
+      "id": "d4c79f37-c64a-499f-90d1-5966c877069e",
+      "name": "Clean Air Systems",
+      "website": "https://example.com/clean-air",
+      "contactName": "",
+      "email": "",
+      "phone": "",
+      "accountNumber": "",
+      "shippingNotes": "",
+      "notes": ""
+    }
+  ],
+  "offers": [
+    {
+      "id": "a4e6026e-2cd1-4192-9559-a735a379293e",
+      "unitPrice": 1249500,
+      "partNumber": "PT-L1440",
+      "url": "",
+      "dateChecked": "2026-12-01",
+      "selected": true,
+      "notes": "Quote Q-2291, 6–8 week lead time",
+      "itemId": "a9f61a19-31ee-473a-83bc-863a3fe19be6",
+      "vendorId": "8c7716d5-9d48-44c0-86bc-ef82ac020dbe"
+    },
+    {
+      "id": "df160fdc-fe0f-42f2-be17-c38bb716c5d7",
+      "unitPrice": 1189900,
+      "partNumber": "MD-14X40-G",
+      "url": "",
+      "dateChecked": "2026-12-01",
+      "selected": false,
+      "notes": "In stock; no install support",
+      "itemId": "a9f61a19-31ee-473a-83bc-863a3fe19be6",
+      "vendorId": "f45c2173-3baf-4d7a-9c4c-3d46dc613d1b"
+    },
+    {
+      "id": "465852e0-a78f-48ee-aaa8-91b8f1ee0e2e",
+      "unitPrice": 54900,
+      "partNumber": "PT-4J8",
+      "url": "",
+      "dateChecked": "2026-12-01",
+      "selected": true,
+      "notes": "",
+      "itemId": "bed6c0a0-81c5-4945-8ce8-9f3416fcec0e",
+      "vendorId": "8c7716d5-9d48-44c0-86bc-ef82ac020dbe"
+    },
+    {
+      "id": "f5f84fd1-db55-4d02-811d-679209d01500",
+      "unitPrice": 47500,
+      "partNumber": "MD-CH8-4",
+      "url": "",
+      "dateChecked": "2026-12-01",
+      "selected": false,
+      "notes": "",
+      "itemId": "bed6c0a0-81c5-4945-8ce8-9f3416fcec0e",
+      "vendorId": "f45c2173-3baf-4d7a-9c4c-3d46dc613d1b"
+    },
+    {
+      "id": "2364dc55-14aa-4e1f-b3c5-f4dc18a7bc1d",
+      "unitPrice": 2450000,
+      "partNumber": "MD-CNC48",
+      "url": "",
+      "dateChecked": "2026-12-01",
+      "selected": true,
+      "notes": "Includes VFD and vacuum table",
+      "itemId": "2c3d82e9-6591-4b56-81db-cc22a9ca2081",
+      "vendorId": "f45c2173-3baf-4d7a-9c4c-3d46dc613d1b"
+    },
+    {
+      "id": "4e15ce40-7032-43f4-818b-e184e94a780b",
+      "unitPrice": 2295000,
+      "partNumber": "MS-RTR-48",
+      "url": "",
+      "dateChecked": "2026-12-01",
+      "selected": false,
+      "notes": "Education pricing",
+      "itemId": "2c3d82e9-6591-4b56-81db-cc22a9ca2081",
+      "vendorId": "6d21b53c-b1ae-4996-8a2a-91af15b50af5"
+    },
+    {
+      "id": "4d9a2d73-df92-40dd-9ec6-d688657369f0",
+      "unitPrice": 489900,
+      "partNumber": "MS-PCS-36",
+      "url": "",
+      "dateChecked": "2026-12-01",
+      "selected": true,
+      "notes": "",
+      "itemId": "d75aab6b-d122-4240-9684-5d9510085ff3",
+      "vendorId": "6d21b53c-b1ae-4996-8a2a-91af15b50af5"
+    },
+    {
+      "id": "ab72b8da-73ea-4d61-8734-15626eb3e4c8",
+      "unitPrice": 499000,
+      "partNumber": "MD-TS-SS",
+      "url": "",
+      "dateChecked": "2026-12-01",
+      "selected": false,
+      "notes": "",
+      "itemId": "d75aab6b-d122-4240-9684-5d9510085ff3",
+      "vendorId": "f45c2173-3baf-4d7a-9c4c-3d46dc613d1b"
+    },
+    {
+      "id": "15307abb-1f19-490f-b8ed-842c45a0802b",
+      "unitPrice": 395000,
+      "partNumber": "CAS-CY5",
+      "url": "",
+      "dateChecked": "2026-12-01",
+      "selected": true,
+      "notes": "",
+      "itemId": "2e5349e1-b8a9-4fb6-bcc8-4cc83c37669d",
+      "vendorId": "d4c79f37-c64a-499f-90d1-5966c877069e"
+    },
+    {
+      "id": "6bee9ffd-a7d7-4ff0-b75f-e8fb4a0f1df3",
+      "unitPrice": 362500,
+      "partNumber": "MD-DC5",
+      "url": "",
+      "dateChecked": "2026-12-01",
+      "selected": false,
+      "notes": "",
+      "itemId": "2e5349e1-b8a9-4fb6-bcc8-4cc83c37669d",
+      "vendorId": "f45c2173-3baf-4d7a-9c4c-3d46dc613d1b"
+    },
+    {
+      "id": "b08d50c8-1074-41c9-8306-73c86ed4abb8",
+      "unitPrice": 1150000,
+      "partNumber": "MS-CO2-60",
+      "url": "",
+      "dateChecked": "2026-12-01",
+      "selected": true,
+      "notes": "",
+      "itemId": "4c14842d-7478-4c39-b3f8-ce0c55a8a2ae",
+      "vendorId": "6d21b53c-b1ae-4996-8a2a-91af15b50af5"
+    },
+    {
+      "id": "726bba31-c195-4574-af2a-658b8c91703a",
+      "unitPrice": 1225000,
+      "partNumber": "PT-LZ60",
+      "url": "",
+      "dateChecked": "2026-12-01",
+      "selected": false,
+      "notes": "",
+      "itemId": "4c14842d-7478-4c39-b3f8-ce0c55a8a2ae",
+      "vendorId": "8c7716d5-9d48-44c0-86bc-ef82ac020dbe"
+    },
+    {
+      "id": "ccc49508-9c9b-45ac-8a20-7dcf85ccac4b",
+      "unitPrice": 210000,
+      "partNumber": "CAS-FX200",
+      "url": "",
+      "dateChecked": "2026-12-01",
+      "selected": true,
+      "notes": "",
+      "itemId": "02579dc2-3999-4978-8c0c-ff15438c77b2",
+      "vendorId": "d4c79f37-c64a-499f-90d1-5966c877069e"
+    },
+    {
+      "id": "b959baa0-cc9c-437d-9d33-36a07976088c",
+      "unitPrice": 119900,
+      "partNumber": "MS-FDM-PRO",
+      "url": "",
+      "dateChecked": "2026-12-01",
+      "selected": true,
+      "notes": "",
+      "itemId": "ff39dbdc-5278-44bf-9978-4b10c4ed5fe4",
+      "vendorId": "6d21b53c-b1ae-4996-8a2a-91af15b50af5"
+    },
+    {
+      "id": "382cf644-df2c-471f-9e24-ed3b5f215a75",
+      "unitPrice": 109900,
+      "partNumber": "PT-3DP",
+      "url": "",
+      "dateChecked": "2026-12-01",
+      "selected": false,
+      "notes": "",
+      "itemId": "ff39dbdc-5278-44bf-9978-4b10c4ed5fe4",
+      "vendorId": "8c7716d5-9d48-44c0-86bc-ef82ac020dbe"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "e94f3f97-38ee-42bd-803a-d7072da2b293",
+      "name": "Fabrication Shop",
+      "notes": "Ground floor, roll-up door, 3-phase available."
+    },
+    {
+      "id": "b05f46ec-2c48-497c-8440-95a30afe32a4",
+      "name": "Digital Fab Studio",
+      "notes": "Second floor; exterior wall for venting."
+    }
+  ],
+  "tagGroups": [
+    {
+      "id": "94d8e8d2-9598-4aab-ae8a-956a53581fd5",
+      "name": "Category",
+      "color": "#2563eb"
+    },
+    {
+      "id": "ea751879-9fa0-4a10-9c0e-54d997f0a109",
+      "name": "Infrastructure",
+      "color": "#d97706"
+    },
+    {
+      "id": "37ff3920-61ec-4012-818c-494c99eab64b",
+      "name": "Area",
+      "color": "#059669"
+    }
+  ],
+  "tags": [
+    {
+      "id": "034d9a9c-bb0b-4683-8894-8268c7956fba",
+      "name": "Machining",
+      "groupId": "94d8e8d2-9598-4aab-ae8a-956a53581fd5"
+    },
+    {
+      "id": "d3ce06ef-32a6-4726-84e5-ba948b8a3c9a",
+      "name": "Woodworking",
+      "groupId": "94d8e8d2-9598-4aab-ae8a-956a53581fd5"
+    },
+    {
+      "id": "43d6c225-5473-44aa-b659-280293f38770",
+      "name": "Digital fabrication",
+      "groupId": "94d8e8d2-9598-4aab-ae8a-956a53581fd5"
+    },
+    {
+      "id": "b26f70f3-d34c-4144-84c6-4cf094891131",
+      "name": "Tooling",
+      "groupId": "94d8e8d2-9598-4aab-ae8a-956a53581fd5"
+    },
+    {
+      "id": "1eb496e6-b8b4-4c94-bbd8-16487b04973a",
+      "name": "Support equipment",
+      "groupId": "ea751879-9fa0-4a10-9c0e-54d997f0a109"
+    },
+    {
+      "id": "63bf29c7-88c0-47cb-adae-cd9213be43cb",
+      "name": "Consumables",
+      "groupId": "94d8e8d2-9598-4aab-ae8a-956a53581fd5"
+    },
+    {
+      "id": "3c3bb755-8dc8-4b7f-997a-0b0c1420a909",
+      "name": "Metal area",
+      "groupId": "37ff3920-61ec-4012-818c-494c99eab64b"
+    },
+    {
+      "id": "55d4b3c1-35bc-4f5f-8355-5447757742b1",
+      "name": "Wood area",
+      "groupId": "37ff3920-61ec-4012-818c-494c99eab64b"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "01e040a4-c578-46f3-8bd7-26a91f6f3025",
+      "name": "120V dedicated circuit",
+      "unit": "circuit"
+    },
+    {
+      "id": "b66113a0-3a89-45ae-b4f7-f8542dff5b1f",
+      "name": "220V circuit",
+      "unit": "circuit"
+    },
+    {
+      "id": "fabc264d-40a0-4480-bed4-1b47b59a2331",
+      "name": "Ventilation / fume extraction",
+      "unit": "drop"
+    },
+    {
+      "id": "3115eb15-1f9f-492a-a0c2-1c5c67d59def",
+      "name": "Dust collection",
+      "unit": "drop"
+    },
+    {
+      "id": "7073201f-de1b-4c2d-abd9-3a4d46070b37",
+      "name": "Compressed air",
+      "unit": "drop"
+    },
+    {
+      "id": "4cae958c-96b0-40c5-94ca-3728fa3c1303",
+      "name": "Network drop",
+      "unit": "drop"
+    },
+    {
+      "id": "e23b1579-f827-47d7-a797-aaa586759ea1",
+      "name": "Water / drain",
+      "unit": "connection"
+    }
+  ],
+  "phases": [
+    {
+      "id": "25d232a2-270f-4e20-9032-31e936d0262f",
+      "name": "Phase 1: Core shop",
+      "order": 0,
+      "startDate": "2027-01-15",
+      "endDate": "2027-05-31"
+    },
+    {
+      "id": "6a79ef85-e0c1-4fb1-a353-ba6515563ca5",
+      "name": "Phase 2: Expansion",
+      "order": 1,
+      "startDate": "2027-06-01",
+      "endDate": "2027-12-31"
+    }
+  ],
+  "statuses": [
+    {
+      "id": "cb19e310-ac0f-4769-bd31-59a6c747260e",
+      "name": "Idea",
+      "order": 0,
+      "committed": false
+    },
+    {
+      "id": "1db4895b-08ea-493d-9329-7ccb522774c2",
+      "name": "Planned",
+      "order": 1,
+      "committed": false
+    },
+    {
+      "id": "9b79ede8-4e7a-44cb-96b6-f2918e5334ee",
+      "name": "Quoted",
+      "order": 2,
+      "committed": false
+    },
+    {
+      "id": "6947794e-7f69-4785-adf3-962aea60d263",
+      "name": "Ordered",
+      "order": 3,
+      "committed": true
+    },
+    {
+      "id": "c0651090-4a2d-4adb-8d43-746df4da9443",
+      "name": "Received",
+      "order": 4,
+      "committed": true
+    },
+    {
+      "id": "6327a77f-373a-4bf6-8702-dc409d7ed592",
+      "name": "Installed",
+      "order": 5,
+      "committed": true
+    }
+  ],
+  "budgets": [
+    {
+      "id": "31ceb310-c437-437a-afa4-ef6f21689d57",
+      "name": "Innovation Lab build-out",
+      "amount": 8000000,
+      "notes": "FY27 capital allocation."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "7ed7ff89-2842-4479-94f3-60aff04075fd",
+      "name": "Scenario B: No metal lathe",
+      "notes": "Defer metalworking; buy cheaper chuck if we keep it later.",
+      "overrides": {
+        "a9f61a19-31ee-473a-83bc-863a3fe19be6": {
+          "included": false
+        }
+      }
+    },
+    {
+      "id": "3ee69cf3-120e-41ae-93ce-a3c40d13b814",
+      "name": "Scenario C: Budget vendors",
+      "notes": "Cheapest offer everywhere, fewer printers.",
+      "overrides": {
+        "2c3d82e9-6591-4b56-81db-cc22a9ca2081": {
+          "selectedOfferId": "4e15ce40-7032-43f4-818b-e184e94a780b"
+        },
+        "2e5349e1-b8a9-4fb6-bcc8-4cc83c37669d": {
+          "selectedOfferId": "6bee9ffd-a7d7-4ff0-b75f-e8fb4a0f1df3"
+        },
+        "ff39dbdc-5278-44bf-9978-4b10c4ed5fe4": {
+          "quantity": 2
+        }
+      }
+    }
+  ]
+}
